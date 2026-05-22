@@ -1,0 +1,12 @@
+name: Security Testing Workflow
+on:
+  issues:
+    types: [opened]
+
+jobs:
+  analyze-input:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Handle Issue Title
+        run: |
+          echo "Processing: ${{ github.event.issue.title }}"
